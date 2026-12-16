@@ -12,7 +12,8 @@ Bases de datos relacionales y modelado, adquisición de datos (archivos y APIs),
 
 | Carpeta | Entrega | Contenido |
 |---|---|---|
-| [`Ejercicio_M1_Repaso_Python`](Ejercicio_M1_Repaso_Python/) | M1 · Repaso de Python para análisis de datos | Tipos básicos, bucles y condicionales, diccionarios y la función `resumen_estadistico` |
+| [`Ejercicio_M1_Repaso_Python`](Ejercicio_M1_Repaso_Python/) | M1 · Repaso de Python para análisis de datos | Tipos básicos, bucles y condicionales, diccionarios y la función `resumen_estadistico`, más los extras de modularización con `.py` y comparación con Pandas |
+| [`Ejercicio_M1_SQL_Basico`](Ejercicio_M1_SQL_Basico/) | M1 · Sintaxis SQL fundamental para consultar tablas | `SELECT`, `WHERE`, `IS NULL`, `GROUP BY` y `HAVING` en SQLite, con validación de la carga, transacciones y comparación con Pandas |
 
 ## Estructura
 
@@ -20,6 +21,7 @@ Bases de datos relacionales y modelado, adquisición de datos (archivos y APIs),
 proyectos_DataScience_II/
 ├── data/                          # Datasets compartidos por las entregas (cuando correspondan)
 ├── Ejercicio_M1_Repaso_Python/    # Una carpeta por entrega, con su notebook y su README
+├── Ejercicio_M1_SQL_Basico/
 ├── requirements.txt
 └── README.md
 ```
